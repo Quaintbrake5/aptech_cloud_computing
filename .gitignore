@@ -4,4 +4,4 @@ node_modules
 .remember/*
 /generated/prisma
 .claude/*
-church_mgt_system/*
+/embassy_mgt_system/*
