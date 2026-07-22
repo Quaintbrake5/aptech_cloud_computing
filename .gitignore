@@ -1,0 +1,7 @@
+node_modules
+# Keep environment variables out of version control
+.env
+.remember/*
+/generated/prisma
+.claude/*
+church_mgt_system/*
